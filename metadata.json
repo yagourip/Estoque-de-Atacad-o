@@ -1,0 +1,6 @@
+{
+  "name": "AtacadoStock - Gestão de Estoque Atacadão",
+  "description": "Sistema completo de estoque para atacado e distribuição: controle de mercadorias em estoque, a caminho e a receber, alertas de estoque mínimo, gestão de valores de custo/venda e sincronização com Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
